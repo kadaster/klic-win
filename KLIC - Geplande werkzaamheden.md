@@ -1,4 +1,4 @@
-# Geplande en uitgevoerde werkzaamheden (bijgewerkt 5 november)
+# Geplande en uitgevoerde werkzaamheden (bijgewerkt 3 december)
 -------------------------------------------------------------------------------------
 ## Release – medio 2027
 
@@ -7,28 +7,38 @@ In 2027 stapt het Kadaster over op een veilig en toekomstbestendig inlogsysteem.
 Als u niet inlogt met eHerkenning dan is vanaf de implementatie inloggen met uw e-mailadres en 2 factor authenticatie zoals Google of Microsoft authenticator verplicht. Meer informatie vindt u op [E-mailadres doorgeven voor Mijn Kadaster - Kadaster.nl zakelijk](https://www.kadaster.nl/zakelijk/mijn-kadaster/emailadres-doorgeven-mijn-kadaster).
 
 -------------------------------------------------------------------------------------
-## Release – eind november 2026
+## Release – medio december 2026
+
+**Nieuwe KLIC-meldnummergenerator**:   \
+Vanwege technische redenen gaan wij gebruik maken van een nieuwe KLIC-meldnummergenerator.  \
+Na de release van deze nieuwe generator start de nummerreeks bij 26G2000001 / 26O2000001 / 26C2000001 en loopt weer verder op. Dit betekent een sprong in de KLIC-meldnummering.  \
+De meldingen blijven hetzelfde formaat en opmaak houden en op dezelfde manier afgehandeld. Het enige verschil is de eerste digit van het meldingnummer áchter de letter die de soort melding aangeeft: dat is vóór de release een 0 ná de release een 2.  \
+Op deze manier is volledig transparant vanaf welk moment de nieuwe generator gebruikt wordt. Functioneel wijzigt er niets. Door deze sprong naar 2 miljoen te maken houden we unieke meldnummers én borgen we deze uniciteit in het geval van een terugval naar de oude nummergenerator. Het is essentieel dat ieder KLIC-meldnummer uniek is en blijft.  \
+In 2027 starten we dan weer met een nieuwe (jaar)reeks vanaf 27G0000001 / 27O0000001 / 27C0000001.
+
+-------------------------------------------------------------------------------------
+## Release – november/december 2026
 
 > Externe Test Omgeving (ETO) per 14 oktober 
 
 Voor deze release zijn de volgende onderwerpen gepland:
 
-**BMKL API**:
+**BMKL API**: (*release: 30-11-2026*)
 - Strikter beleid bij quotes (') in URL's.  \
   voorheen werden quotes op sommige plaatsen in API endpoints getolereerd. Dit is aangescherpt. (ID 10478)
 - Het veld `meerinformatie` die in de API response bij foutmeldingen werd teruggegeven is weggehaald. Deze werd immers niet gebruikt. (ID 9770)
 
-**Decentrale aanleveringen**:
-- Er is een controle toegevoegd op reeds geldende afspraken met betrekking tot het gebruik van ongeldige tekens in bestandsnamen bij decentrale aanleveringen (ID 10407)  \
+**Decentrale aanleveringen** en **Centraal Actualiseren**:
+- Er is een controle toegevoegd op reeds geldende afspraken met betrekking tot het gebruik van ongeldige tekens in bestandsnamen bij decentrale aanleveringen (ID 10407) en centrale actualiseren (ID 10431)  \
   Er wordt nu actief gevalideerd of een bestandsnaam vreemde tekens bevat. Als geldige tekens worden gezien de ASCII-characters:  \
   "a-z", "A-Z", "0-9", "<spatie>", ".", "-", "_", "(" en ")"   \
-  Meer informatie vindt u op [B2B-koppeling BMKL 2.1](https://github.com/kadaster/klic-win/blob/master/BMKL/BMKL%202.1/BMKL%202.1%20(B2B-koppeling%20beheerdersinformatie).md#samenstellen-zipbestand)
+  Meer informatie vindt u op [B2B-koppeling BMKL 2.1](https://github.com/kadaster/klic-win/blob/master/BMKL/BMKL%202.1/BMKL%202.1%20(B2B-koppeling%20beheerdersinformatie).md#samenstellen-zipbestand) en [B2B-koppeling actualiseren documenten](https://github.com/kadaster/klic-win/blob/master/Actualiseren/Documenten/B2B-koppeling%20actualiseren%20documenten.md#validatieregels) .
 
 **Aanvragen**:
 - Startdatum na huidige dag: (ID 10282)  \
   Aanvragen die via de B2B API ingestuurd worden, mogen niet meer de startdatum van vandaag hebben. Bij aanvragen via het Online portaal was het al niet mogelijk om deze dag te selecteren.
  
-**Terugmeldproces**:
+**Terugmeldproces**: (*release: 30-11-2026*)
 - Als gemeente een terugmelding accepteert nadat deze als wees is overgedragen, leidt dit niet langer tot handmatige acties voor het afsluiten van de terugmelding. (ID 10093)
 - Verbetering HTTP statuscode bij het niet tonen van records. Er is nu een duidelijker onderscheid tussen 'niet gemachtigd' (403) en 'object niet gevonden' (404). (ID 10230)
 
