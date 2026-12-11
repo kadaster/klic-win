@@ -1,4 +1,4 @@
-# Geplande en uitgevoerde werkzaamheden (bijgewerkt 8 december)
+# Geplande en uitgevoerde werkzaamheden (bijgewerkt 11 december)
 -------------------------------------------------------------------------------------
 ## Release – medio 2027
 
@@ -29,12 +29,12 @@ Voor deze release zijn de volgende onderwerpen gepland:
 - Het veld `meerinformatie` die in de API response bij foutmeldingen werd teruggegeven is weggehaald. Deze werd immers niet gebruikt. (ID 9770)
 
 **Decentrale aanleveringen** en **Centraal Actualiseren**:
-- Er is een controle toegevoegd op reeds geldende afspraken met betrekking tot het gebruik van ongeldige tekens in bestandsnamen bij decentrale aanleveringen (ID 10407) (*release: ntb december*) en centrale actualiseren (ID 10431) (*release: 8-12-2026*)  \
+- Er is een controle toegevoegd op reeds geldende afspraken met betrekking tot het gebruik van ongeldige tekens in bestandsnamen bij decentrale aanleveringen (ID 10407) (*release: 30 november*) en centraal actualiseren (ID 10431) (*release: 8-12-2026*)  \
   Er wordt nu actief gevalideerd of een bestandsnaam vreemde tekens bevat. Als geldige tekens worden gezien de ASCII-characters:  \
   "a-z", "A-Z", "0-9", "<spatie>", ".", "-", "_", "(" en ")"   \
   Meer informatie vindt u op [B2B-koppeling BMKL 2.1](https://github.com/kadaster/klic-win/blob/master/BMKL/BMKL%202.1/BMKL%202.1%20(B2B-koppeling%20beheerdersinformatie).md#samenstellen-zipbestand) en [B2B-koppeling actualiseren documenten](https://github.com/kadaster/klic-win/blob/master/Actualiseren/Documenten/B2B-koppeling%20actualiseren%20documenten.md#validatieregels) .
 
-**Aanvragen**:
+**Aanvragen**: (*release: 9-12-2026*)
 - Startdatum na huidige dag: (ID 10282)  \
   Aanvragen die via de B2B API ingestuurd worden, mogen niet meer de startdatum van vandaag hebben. Bij aanvragen via het Online portaal was het al niet mogelijk om deze dag te selecteren.
  
